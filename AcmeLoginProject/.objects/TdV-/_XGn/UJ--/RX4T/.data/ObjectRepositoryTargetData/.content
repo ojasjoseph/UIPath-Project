@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3BXZIEEGoECQIG1x-EB1Qg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="ad34e255-f78e-4c2b-a8a4-7be131fc67b2" CvElementArea="207, 882, 94, 54" CvTextArea="227, 899, 54, 24" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="207, 882, 94, 54" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="37e9943f-0af3-4871-b9c2-c9941d4a2e05" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Log In - Google Chrome' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3224632d8dbd5a51c93d9bf670df114f.png" xmlns="">0NHQSOe5mXkujjt48BBcSfg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

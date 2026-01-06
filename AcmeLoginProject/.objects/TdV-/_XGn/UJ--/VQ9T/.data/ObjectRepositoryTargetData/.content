@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Xytwiqng-0qrHomMWXCAQA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="28945f60-7820-42cf-a53b-3a66afd892b2" CvElementArea="207, 746, 728, 55" CvType="InputBox" DesignTimeRectangle="207, 746, 728, 55" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="53191190-7707-4e6c-b636-78fe89788cd6" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='ACME System 1 - Log In - Google Chrome' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="28945f60-7820-42cf-a53b-3a66afd892b2" CvTextArea="207, 714, 108, 19" CvTextArgument="Password:" CvType="Text" DesignTimeRectangle="207, 714, 108, 19" ElementType="Text" Guid="b2be5e94-4249-4fe2-bee1-0092e33c67d4" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="afc8fa0e9ae85ca89ee544fc295f557e.png" xmlns="">00uDjxPjxJEWX3xq8EWTCLw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

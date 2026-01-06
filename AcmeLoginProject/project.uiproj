@@ -1,0 +1,6 @@
+{
+  "Name": "AcmeLoginProject",
+  "ProjectType": "Process",
+  "Description": "To login in Acme Website",
+  "MainFile": "Main.xaml"
+}

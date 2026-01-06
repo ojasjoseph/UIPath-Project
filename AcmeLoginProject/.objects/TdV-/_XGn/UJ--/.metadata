@@ -1,0 +1,13 @@
+﻿{
+  "Name": "ACME System 1 - Log In - Google Chrome",
+  "Type": "Screen",
+  "Id": "UJ--O28Y9kGrGH57m6BBdA",
+  "Reference": "u5WgyfSmnUSImPg6UQCgGA/UJ--O28Y9kGrGH57m6BBdA",
+  "ParentRef": "u5WgyfSmnUSImPg6UQCgGA/_XGnP9VvGk2q5zpOQmvZYQ",
+  "Created": "2025-12-18T07:31:01.3228521Z",
+  "Updated": "2025-12-18T07:31:01.3228521Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

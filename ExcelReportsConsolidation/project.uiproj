@@ -1,0 +1,6 @@
+{
+  "Name": "Excel Reports Consolidation",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
